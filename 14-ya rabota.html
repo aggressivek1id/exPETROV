@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<body>
+    <button onclick="game('к')">Камень</button>
+    <button onclick="game('н')">Ножницы</button>
+    <button onclick="game('б')">Бумага</button>
+    
+    <script>
+        function game(u) {
+            const c = ['к','н','б'][Math.random()*3|0];
+            if (u===c) alert('Ничья');
+            else if ((u==='к'&&c==='н')||(u==='н'&&c==='б')||(u==='б'&&c==='к')) alert('Выиграл');
+            else alert('Проиграл');
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        input, select { 
+            display: block; 
+            margin: 10px 0; 
+            padding: 5px;
+        }
+    </style>
+</head>
+<body>
+    <h3>Форма заказа</h3>
+    
+    <input type="text" id="name" placeholder="Имя">
+    <input type="text" id="address" placeholder="Адрес">
+    
+    <select id="product">
+        <option value="1000">Телефон - 1000 руб</option>
+        <option value="2000">Ноутбук - 2000 руб</option>
+        <option value="500">Наушники - 500 руб</option>
+    </select>
+    
+    <input type="number" id="quantity" placeholder="Количество" value="1">
+    
+    <button onclick="placeOrder()">Заказать</button>
+    
+    <div id="orderResult"></div>
+    
+    <script>
+        function placeOrder() {
+            const name = document.getElementById('name').value;
+            const product = document.getElementById('product');
+            const quantity = document.getElementById('quantity').value;
+            const total = product.value * quantity;
+            
+            if (name) {
+                document.getElementById('orderResult').innerHTML = 
+                    `Заказ оформлен!<br>
+                     Имя: ${name}<br>
+                     Товар: ${product.options[product.selectedIndex].text}<br>
+                     Сумма: ${total} руб`;
+            } else {
+                document.getElementById('orderResult').textContent = 'Введите имя';
+            }
+        }
+    </script>
+</body>
+</html>

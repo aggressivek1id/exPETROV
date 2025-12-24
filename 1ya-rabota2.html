@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <style>
+        body {
+            font-family: monospace;
+            line-height: 1;
+        }
+        .row {
+            white-space: nowrap;
+        }
+    </style>
+</head>
+<body>
+    <h3>Простая шахматная доска:</h3>
+    
+    <div id="board"></div>
+    
+    <script>
+        let board = '';
+
+        // Создаем доску 8x8
+        for (let i = 8; i > 0; i--) {
+            board += `<div class="row">`;
+            for (let j = 0; j < 8; j++) {
+                // Чередуем символы для черных и белых клеток
+                if ((i + j) % 2 === 0) {
+                    board += '⬜';
+                } else {
+                    board += '⬛';
+                }
+            }
+            board += ` ${i}</div>`;
+        }
+        
+        // Добавляем буквы внизу
+        board += '<div class="row">abcdefgh</div>';
+        
+        document.getElementById('board').innerHTML = board;
+    </script>
+</body>
+</html>

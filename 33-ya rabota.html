@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<body>
+    <input id="g"><button onclick="check()">✓</button>
+    <p id="r"></p>
+    
+    <script>
+        const s = Math.random()*100|0 + 1;
+        function check() {
+            const n = +g.value;
+            if (n===s) r.textContent='Угадал';
+            else if (n<s) r.textContent='Больше';
+            else r.textContent='Меньше';
+        }
+    </script>
+</body>
+</html>

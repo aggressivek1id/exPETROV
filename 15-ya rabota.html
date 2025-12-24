@@ -1,0 +1,15 @@
+//15. Создайте калькулятор, который выполняет базовые арифметические операции (сложение, вычитание, умножение, деление).
+
+<!DOCTYPE html>
+<html>
+<body>
+    <input id="x">
+    <input id="y">
+    <br>
+    <button onclick="r.textContent = +x.value + +y.value">+</button>
+    <button onclick="r.textContent = x.value - y.value">-</button>
+    <button onclick="r.textContent = x.value * y.value">×</button>
+    <button onclick="r.textContent = y.value != 0 ? x.value / y.value : 'Ошибка'">÷</button>
+    <div id="r"></div>
+</body>
+</html>

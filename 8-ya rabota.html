@@ -1,0 +1,30 @@
+//8. Реализуйте слайдер изображений с кнопками "вперёд" и "назад".
+<!DOCTYPE html>
+<html>
+<body>
+    <div>
+        <img id="slider" src="../фото\Британский музей.jpg" width="300">
+    </div>
+    <button onclick="prev()">Назад</button>
+    <button onclick="next()">Вперед</button>
+    
+    <script>
+        let images = ['../фото\Британский музей.jpg', '../фото\лувр.jpg', './фото\Британский музей.jpg'];
+        let current = 0;
+        
+        function show() {
+            document.getElementById('slider').src = images[current];
+        }
+        
+        function next() {
+            current = (current + 1) % images.length;
+            show();
+        }
+        
+        function prev() {
+            current = (current - 1 + images.length) % images.length;
+            show();
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<body>
+    <button onclick="getWeather()">Получить погоду</button>
+    <div id="weather"></div>
+    
+    <script>
+        function getWeather() {
+            fetch('https://api.open-meteo.com/v1/forecast?latitude=55.7558&longitude=37.6173&current_weather=true')
+                .then(r => r.json())
+                .then(d => {
+                    document.getElementById('weather').innerHTML = 
+                        `Температура: ${d.current_weather.temperature}°C<br>
+                         Ветер: ${d.current_weather.windspeed} км/ч`;
+                });
+        }
+    </script>
+</body>
+</html>

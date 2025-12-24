@@ -1,0 +1,22 @@
+//2. Создайте галерею изображений, где при клике на миниатюру открывается большое изображение.
+<!DOCTYPE html>
+<html>
+<body>
+    <div>
+        <img src="../фото\Британский музей.jpg" 
+             onclick="document.getElementById('big').src=this.src" 
+             width="100">
+        <img src="../фото\лувр.jpg" 
+             onclick="document.getElementById('big').src=this.src" 
+             width="100">
+        <img src="../фото\Британский музей.jpg" 
+             onclick="document.getElementById('big').src=this.src" 
+             width="100">
+    </div>
+    
+    <div>
+        <img id="big" src="../фото\Британский музей.jpg" 
+             width="400">
+    </div>
+</body>
+</html>

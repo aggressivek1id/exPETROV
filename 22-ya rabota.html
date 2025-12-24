@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<body>
+    <input id="i"><button onclick="add()">+</button>
+    <ul id="list"></ul>
+    
+    <script>
+        function add() {
+            if (i.value) {
+                list.innerHTML += `<li>${i.value} <button onclick="this.parentElement.remove()">X</button></li>`;
+                i.value = '';
+            }
+        }
+        i.onkeypress = e => e.key === 'Enter' && add();
+    </script>
+</body>
+</html>

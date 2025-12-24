@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<body>
+    <input id="str1" placeholder="Первое слово">
+    <input id="str2" placeholder="Второе слово">
+    <button onclick="check()">Проверить</button>
+    <div id="result"></div>
+    
+    <script>
+        function check() {
+            const a = document.getElementById('str1').value;
+            const b = document.getElementById('str2').value;
+            const sortedA = a.toLowerCase().split('').sort().join('');
+            const sortedB = b.toLowerCase().split('').sort().join('');
+            
+            document.getElementById('result').textContent = 
+                sortedA === sortedB ? 'Анаграммы!' : 'Не анаграммы';
+        }
+    </script>
+</body>
+</html>

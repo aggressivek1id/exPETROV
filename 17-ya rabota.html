@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<body>
+    <input onkeyup="filter()">
+    <div>Яблоко</div><div>Банан</div><div>Апельсин</div>
+    
+    <script>
+        function filter() {
+            const s = document.querySelector('input').value.toLowerCase();
+            document.querySelectorAll('div').forEach(d => {
+                d.style.display = d.textContent.toLowerCase().includes(s) ? 'block' : 'none';
+            });
+        }
+    </script>
+</body>
+</html>

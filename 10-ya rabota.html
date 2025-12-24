@@ -1,0 +1,21 @@
+10. Реализуйте переключение темы страницы (светлая/тёмная) с использованием classList.
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        body {
+            background: white;
+            color: black;
+        }
+        .dark {
+            background: black;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <button onclick="document.body.classList.toggle('dark')">
+        Сменить тему
+    </button>
+</body>
+</html>

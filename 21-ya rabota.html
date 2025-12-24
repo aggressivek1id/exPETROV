@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<body>
+    <button onclick="addImg('https://i.pinimg.com/originals/10/85/b3/1085b3affa08547a400b6a3e3f878914.jpg')">Добавить картинку</button>
+    <div id="container"></div>
+    
+    <script>
+        function addImg(src) {
+            const img = new Image();
+            img.src = src;
+            document.getElementById('container').appendChild(img);
+        }
+    </script>
+</body>
+</html>
